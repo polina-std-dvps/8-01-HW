@@ -55,6 +55,7 @@ Docker пробрасывает порт 8080 хостовой машины на
 При выполнении команды docker compose up -d Docker Compose автоматически выбрал файл compose.yaml (а не docker-compose.yaml), так как согласно документации Docker, файл compose.yaml имеет приоритет над docker-compose.yaml. Это новый стандарт именования файлов Compose (с версии Docker Compose v2).
 В результате был запущен только сервис portainer из файла compose.yaml. Сервис registry из файла docker-compose.yaml не был запущен, так как этот файл игнорируется при наличии compose.yaml.
 
+![Итоговый yaml-файл](https://github.com/polina-std-dvps/8-01-HW/blob/main/HW-27/task5/compose.yaml)
 
 ![Скрин к 5му заданию 1](https://github.com/polina-std-dvps/8-01-HW/blob/main/HW-27/task5.0.png)
 
